@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: pink;
+    color: #333333;
+    margin: 40px;
+    line-height: 1.6;
+}
+h1 {
+    color: #1a5fb4;
+    font-size: 32px;
+    text-align: center;
+    border-bottom: 3px solid #1a5fb4;
+    padding-bottom: 10px;
+}
+
+p {
+    background-color: #ffffff;
+    padding: 15px;
+    border-left: 5px solid #26a269;
+    font-size: 18px;
+    text-align: center;
+}
+body{
+    background-image: url("barbie.png") ;
+    backgrou
+}
