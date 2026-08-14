@@ -12,7 +12,7 @@
     <link rel="stylesheet" type="text/css" href="/style.css">
 </head>
 <body>
-    <h1>Cadastro de estudantes</h1>
+    @template.componentes.cabecalho()
     <p>O primeiro template JTE está funcionando, ${estudante} !</p>
     <p> ${frase} !</p>
     @if(dev)
